@@ -8,14 +8,15 @@ tcp-concurrent: true
 proxies:
 - name: https://t.me/YoutubeUnBlockRu
   type: vless
-  server: 87.120.106.95
+  server: 104.16.119.58
   port: 443
-  uuid: fc2c3252-08cc-4b7c-ae27-cf85f2af3270
+  uuid: b2d54357-fe85-4ffb-bdc8-2b73f04c4029
   udp: true
   tls: true
-  network: xhttp
-  client-fingerprint: firefox
-  servername: www.gr-cdn.com
+  network: grpc
+  servername: a1110.afl7t8f.com
+  grpc-opts:
+    grpc-service-name: 644cd9e3b3970690ff1538cebf3acc84c2063cf7
 tun:
   enable: true
   stack: system
