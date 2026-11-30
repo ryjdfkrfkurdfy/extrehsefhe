@@ -6,7 +6,7 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0317 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0334 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.147.184
   port: 10490
@@ -20,7 +20,7 @@ proxies:
   client-fingerprint: firefox
   servername: ads.x5.ru
   flow: xtls-rprx-vision
-- name: '0462 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0490 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
   server: n.polar-tram.online
   port: 41222
@@ -33,7 +33,35 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   servername: sso.passport.yandex.ru
-- name: '0729 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0498 | 🇨🇿 Czechia | 🏳️ SNI-Wildberries | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 193.124.94.153
+  port: 443
+  uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils
+    short-id: 4e9b7a1c5f3d2e68
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: promo-digital.wb.ru
+  flow: xtls-rprx-vision
+- name: '0756 | 🇷🇺 Russia | 🏳️ CIDR-LandVPS | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 194.55.239.205
+  port: 10027
+  uuid: 9b929518-0aa6-4382-86e8-3b371d82c204
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: SpaQwVwYrqARyO6gaKmO7KO84nlL0xOrpTHvoft8dks
+    short-id: 57523ef4b505485f
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: api.vk.ru
+  flow: xtls-rprx-vision
+- name: '0771 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.147.184
   port: 10490
@@ -47,7 +75,7 @@ proxies:
   client-fingerprint: firefox
   servername: ads.x5.ru
   flow: xtls-rprx-vision
-- name: '0749 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0790 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 159.194.229.179
   port: 443
@@ -145,10 +173,12 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0317 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
-  - '0462 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0729 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
-  - '0749 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+  - '0334 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+  - '0490 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0498 | 🇨🇿 Czechia | 🏳️ SNI-Wildberries | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0756 | 🇷🇺 Russia | 🏳️ CIDR-LandVPS | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0771 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+  - '0790 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
