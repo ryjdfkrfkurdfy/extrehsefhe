@@ -6,25 +6,46 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0009 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0035 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: d32e1a92-dd3b-4ac0-a78d-5d6a6032c425
+  server: 78.159.245.192
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
-  network: xhttp
-  servername: uk-cdn.insidenet.ru
-- name: '0055 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu'
+  network: raw
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: news.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0097 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 87.242.94.18
+  server: 81.94.148.181
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: media.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0100 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.86.145.183
   port: 443
-  uuid: 00799b08-1090-4ed3-bec0-0fa26816a703
+  uuid: b2622744-bca9-43d0-9867-76e1dc299100
   udp: true
   tls: true
   network: ws
-  servername: stremnina.online
-- name: '0080 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  servername: apiws.wytys.ru
+- name: '0103 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 188.72.112.1
   port: 443
@@ -33,7 +54,7 @@ proxies:
   tls: true
   network: xhttp
   servername: images.gadgetflow.my
-- name: '0086 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0105 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 188.225.42.83
   port: 443
@@ -43,609 +64,7 @@ proxies:
   client-fingerprint: firefox
   servername: cdn-3f233a.wl5.streamvale.net
   flow: xtls-rprx-vision
-- name: '0101 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  udp: true
-  tls: true
-  network: ws
-  servername: sw-api.telemetryapi.org
-- name: '0106 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: marigold.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  tls: true
-  network: grpc
-  servername: marigold.gerqix.online
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-- name: '0177 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 217.19.122.144
-  port: 1505
-  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
-  udp: true
-  tls: true
-  network: grpc
-  reality-opts:
-    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
-    short-id: a5bd715862513387
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: iv.kommersant.ru
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '0187 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 2f0b0437-93fd-49a9-9d8d-406637fae538
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdnstream.win
-- name: '0212 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 46.182.24.167
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: selec-bs1.gamma-kvn.com
-  flow: xtls-rprx-vision
-- name: '0233 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 161.97.160.224
-  port: 443
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: passport.yandex.ru
-  flow: xtls-rprx-vision
-- name: '0347 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 31.184.215.18
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: files.sdvgamma.xyz
-  flow: xtls-rprx-vision
-- name: '0358 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: api.14887277.xyz
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  network: ws
-  servername: trx.tools
-- name: '0375 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.229.9.157
-  port: 12319
-  uuid: 9c4c44fc-e7d6-4d76-a90e-2142b8cf8485
-  udp: true
-  tls: true
-  network: raw
-  reality-opts:
-    public-key: 8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs
-    short-id: 893c7d482c2d1ac0
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: mob.trust.rumost.top
-  flow: xtls-rprx-vision
-- name: '0376 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: dd3519f8d7626e05
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '0380 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.225.34.128
-  port: 443
-  uuid: c7cd28d8-d7a0-4f42-9ad7-6442130d996b
-  udp: true
-  tls: true
-  servername: edge-de5.mystatic-cdn.ru
-  flow: xtls-rprx-vision
-- name: '0385 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: marigold.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  tls: true
-  network: grpc
-  servername: marigold.gerqix.online
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-- name: '0405 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.140
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  udp: true
-  tls: true
-  network: ws
-  servername: help.cs-on.ru
-- name: '0428 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdnpl.worldfly.io
-- name: '0448 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  udp: true
-  tls: true
-  network: raw
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '0478 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 37.18.14.156
-  port: 1505
-  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
-  udp: true
-  tls: true
-  network: grpc
-  reality-opts:
-    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
-    short-id: a5bd715862513387
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: iv.kommersant.ru
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '0488 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 46.182.24.208
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: selec-bs2.gamma-kvn.com
-  flow: xtls-rprx-vision
-- name: '0494 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 1f917a51-84e3-4ce9-8681-6980ae9d38d2
-  udp: true
-  tls: true
-  network: xhttp
-  servername: yccdn.cloud.yandex.net
-- name: '0503 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.225.42.83
-  port: 443
-  uuid: 93fd3ba7-ccc3-4f11-bf49-5ea39331f16b
-  udp: true
-  tls: true
-  network: raw
-  client-fingerprint: firefox
-  servername: cdn-3f233a.wl5.streamvale.net
-  flow: xtls-rprx-vision
-- name: '0504 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 81.94.148.181
-  port: 5443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
-    short-id: 9d38f712c433fcfb
-    support-x25519mlkem768: true
-  client-fingerprint: qq
-  servername: media.worldpres.xyz
-  flow: xtls-rprx-vision
-- name: '0547 | 🇷🇺 Russia | 🏳️ CIDR-MTS | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 91.185.83.24
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: mws.gamma-kvn.com
-  flow: xtls-rprx-vision
-- name: '0559 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 159.194.229.179
-  port: 443
-  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
-    short-id: '00000000'
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: static.rutube.ru
-  flow: xtls-rprx-vision
-- name: '0605 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 91.218.231.130
-  port: 443
-  uuid: b47f3e9d-7b0a-40fe-b650-1201ab6d1ebe
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  servername: smartcaptcha.yandexcloud.net
-  flow: xtls-rprx-vision
-- name: '0641 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: 144.hexdey.com
-  flow: xtls-rprx-vision
-- name: '0651 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: c60e0287-8958-4f33-ad08-53cbe90f26e9
-  udp: true
-  tls: true
-  network: xhttp
-  servername: yccdn.cloud.yandex.net
-- name: '0712 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '0730 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: s1.mymediafamily.com
-  port: 443
-  uuid: f338a9b2-bb22-485f-a192-7078366ce8b5
-  udp: true
-  tls: true
-  network: xhttp
-  servername: s1.mymediafamily.com
-- name: '0749 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 8af1ac56-283b-4fc5-bb33-6892498a0592
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cache702.gadgetflow.my
-- name: '0790 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.229.9.157
-  port: 12319
-  uuid: 9c4c44fc-e7d6-4d76-a90e-2142b8cf8485
-  udp: true
-  tls: true
-  network: raw
-  reality-opts:
-    public-key: 8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs
-    short-id: 893c7d482c2d1ac0
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: mob.trust.rumost.top
-  flow: xtls-rprx-vision
-- name: '0797 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: copperleaf.gerqix.online
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  udp: true
-  tls: true
-  network: grpc
-  servername: copperleaf.gerqix.online
-  grpc-opts:
-    grpc-service-name: glush.de4.v1
-- name: '0803 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.86.145.183
-  port: 443
-  uuid: 2d58f741-eaa2-40ee-9eac-c10461f6155a
-  udp: true
-  tls: true
-  network: ws
-  servername: apiws.wytys.ru
-- name: '0834 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.86.147.184
-  port: 10490
-  uuid: 127d5b50-9705-416c-9cef-9149710a45e8
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
-    short-id: '4326'
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: ads.x5.ru
-  flow: xtls-rprx-vision
-- name: '0837 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 161.97.160.224
-  port: 443
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: passport.yandex.ru
-  flow: xtls-rprx-vision
-- name: '0850 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 2d58f741-eaa2-40ee-9eac-c10461f6155a
-  udp: true
-  tls: true
-  network: xhttp
-  servername: toterdo.rigdol.garden
-- name: '0859 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: apiws.wytys.ru
-  port: 443
-  uuid: c508d13b-b4fe-41cc-8242-56ad2d7ca576
-  udp: true
-  tls: true
-  network: ws
-  servername: apiws.wytys.ru
-- name: '0870 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 0837c236-226b-4b69-94cf-999192001c02
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ycnl2-n26.subs-sosavpn.ru
-- name: '0879 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 178.214.125.3
-  port: 443
-  uuid: b7639778-26eb-46a0-b979-c03f5beb4ebc
-  udp: true
-  tls: true
-  network: raw
-  reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: cdn.tbank.ru
-  flow: xtls-rprx-vision
-- name: '0888 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 161.97.160.224
-  port: 443
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  udp: true
-  tls: true
-  network: raw
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: passport.yandex.ru
-  flow: xtls-rprx-vision
-- name: '0903 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: c2b17066-5386-0001-803b-5e652c0528f9
-  udp: true
-  tls: true
-  network: ws
-  servername: trx.tools
-- name: '0959 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdn-h2h-nl-1.proffx.ru
-- name: '0997 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 31.184.215.18
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: files.sdvgamma.xyz
-  flow: xtls-rprx-vision
-- name: '1027 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 93fd3ba7-ccc3-4f11-bf49-5ea39331f16b
-  udp: true
-  tls: true
-  network: xhttp
-  servername: videofile.rez.bracken-static-fold.net
-- name: '1053 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: cdnpl.worldfly.io
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdnpl.worldfly.io
-- name: '1060 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 46.243.235.205
-  port: 8443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
-    short-id: 4c2f8435d7555b76
-    support-x25519mlkem768: true
-  client-fingerprint: qq
-  servername: support.helpscenter.xyz
-  flow: xtls-rprx-vision
-- name: '1072 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.86.145.190
-  port: 52831
-  uuid: 4045e08e-ca6d-41a8-aed8-46205a4a9217
-  udp: true
-  tls: true
-  network: xhttp
-  servername: origin.mtrxnet.click
-- name: '1074 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 72.56.38.83
-  port: 443
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-  udp: true
-  tls: true
-  client-fingerprint: ios
-  servername: absolute-disaster.org
-  flow: xtls-rprx-vision
-- name: '1127 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: dcc57d8d-acc8-4198-976f-f88ea9045d90
-  udp: true
-  tls: true
-  network: xhttp
-  servername: toterdo.rigdol.garden
-- name: '1145 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: cdn.white.gigobingo.ru
-  port: 443
-  uuid: 6f77cc80-ad58-4637-84d0-aba1c296ad2f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdn.white.gigobingo.ru
-- name: '1151 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 37.18.14.156
-  port: 1505
-  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
-  udp: true
-  tls: true
-  network: grpc
-  reality-opts:
-    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
-    short-id: a5bd715862513387
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: iv.kommersant.ru
-  grpc-opts:
-    grpc-service-name: grpc
-- name: '1175 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: cdn.oldertown.ru
-  port: 443
-  uuid: 29777784-b5ad-4e2a-be7b-335f033ab97c
-  udp: true
-  tls: true
-  network: xhttp
-  servername: cdn.oldertown.ru
-- name: '1185 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: 144.hexdey.com
-  flow: xtls-rprx-vision
-- name: '1227 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: d32e1a92-dd3b-4ac0-a78d-5d6a6032c425
-  udp: true
-  tls: true
-  network: xhttp
-  servername: ch3-cdn.insidenet.ru
-- name: '1274 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.86.145.183
-  port: 443
-  uuid: dcc57d8d-acc8-4198-976f-f88ea9045d90
-  udp: true
-  tls: true
-  network: ws
-  servername: apiws.wytys.ru
-- name: '1297 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: dd3519f8d7626e05
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '1300 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0120 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: cdn-28yd.dash.gearmonster.org
   port: 443
@@ -654,138 +73,130 @@ proxies:
   tls: true
   network: ws
   servername: cdn-28yd.dash.gearmonster.org
-- name: '1356 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0122 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 178.214.125.3
-  port: 443
-  uuid: b7639778-26eb-46a0-b979-c03f5beb4ebc
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: cdn.tbank.ru
-  flow: xtls-rprx-vision
-- name: '1362 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: c2b17066-5386-0001-803b-5e652c0528f9
-  udp: true
-  tls: true
-  network: ws
-  servername: trx.tools
-- name: '1377 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 46.182.24.167
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: selec-bs1.gamma-kvn.com
-  flow: xtls-rprx-vision
-- name: '1383 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 46.243.233.68
+  server: 46.243.234.85
   port: 8443
   uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
+  network: raw
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: docs.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0134 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.254.18.157
+  port: 4443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: rEd6r4357AWQsw18QD15zCc2NfhGNHHxyPXpFWNslB4
+    short-id: e2db7aabfb2586b1
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: st.mycdn.me
+  flow: xtls-rprx-vision
+- name: '0138 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: s1.mymediafamily.com
+  port: 443
+  uuid: f338a9b2-bb22-485f-a192-7078366ce8b5
+  udp: true
+  tls: true
+  network: xhttp
+  servername: s1.mymediafamily.com
+- name: '0139 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.233.92
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
   reality-opts:
     public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
     short-id: 2ad1cc63d9beec33
     support-x25519mlkem768: true
   client-fingerprint: qq
-  servername: static.worldpres.xyz
+  servername: img.worldpres.xyz
   flow: xtls-rprx-vision
-- name: '1418 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0146 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 2c9f7c18-0656-4891-ba4a-ae256c0e7ba8
-  udp: true
-  tls: true
-  network: xhttp
-  servername: kumar.oblachniy.ink
-- name: '1420 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.225.25.150
-  port: 443
-  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
-  udp: true
-  tls: true
-  network: ws
-  servername: a58n97qm.devcdn.icu
-- name: '1422 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 82.202.182.12
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: max.ru
-- name: '1461 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.140
-  port: 443
-  uuid: cac318d7-6120-40ad-9a7d-ff05fbed0f1f
-  udp: true
-  tls: true
-  network: xhttp
-  servername: blog.cs-on.ru
-- name: '1473 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.189.195.19
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  servername: ktbglppbcjbtwbwidu.fcloudservices.site
-- name: '1491 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 82.202.182.12
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  server: 78.159.245.109
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
   network: raw
   reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
     support-x25519mlkem768: true
   client-fingerprint: qq
-  servername: max.ru
-- name: '1534 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  servername: news.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0165 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  server: 46.243.235.205
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
+  network: raw
   reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: 6b196d2f190f32b3
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
     support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
+  client-fingerprint: qq
+  servername: support.helpscenter.xyz
   flow: xtls-rprx-vision
-- name: '1542 | 🇳🇱 Netherlands | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: hysteria2
-  server: 51.15.19.206
-  port: 8443
-  password: HowdyHysteria2023w0W
+- name: '0177 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: s1.mymediafamily.com
+  port: 443
+  uuid: f338a9b2-bb22-485f-a192-7078366ce8b5
   udp: true
-  sni: vk.com
-  obfs: salamander
-  obfs-password: HysteriaHowdy
-- name: '1550 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  tls: true
+  network: xhttp
+  servername: s1.mymediafamily.com
+- name: '0211 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.234.167
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: img.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0215 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 78.159.245.46
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: news.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0230 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
   server: 217.19.122.144
   port: 1505
@@ -801,45 +212,31 @@ proxies:
   servername: iv.kommersant.ru
   grpc-opts:
     grpc-service-name: grpc
-- name: '1589 | 🇫🇮 Finland | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0239 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 2.27.122.255
+  server: 188.72.112.1
   port: 443
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
+  uuid: 2f0b0437-93fd-49a9-9d8d-406637fae538
   udp: true
   tls: true
-  reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-    support-x25519mlkem768: true
-  client-fingerprint: edge
-  servername: sun9-37.userapi.com
-  flow: xtls-rprx-vision
-- name: '1609 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | TG: @YoutubeUnBlockRu'
+  network: xhttp
+  servername: cdnstream.win
+- name: '0258 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  server: 185.229.9.157
+  port: 12319
+  uuid: 9c4c44fc-e7d6-4d76-a90e-2142b8cf8485
   udp: true
   tls: true
   network: raw
   reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
+    public-key: 8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs
+    short-id: 893c7d482c2d1ac0
     support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: 144.hexdey.com
+  client-fingerprint: firefox
+  servername: mob.trust.rumost.top
   flow: xtls-rprx-vision
-- name: '1653 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.140
-  port: 443
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
-  udp: true
-  tls: true
-  network: ws
-  servername: help.cs-on.ru
-- name: '1763 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0266 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
   server: 78.159.245.109
   port: 5443
@@ -850,10 +247,10 @@ proxies:
     public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
     short-id: 9d38f712c433fcfb
     support-x25519mlkem768: true
-  client-fingerprint: qq
+  client-fingerprint: firefox
   servername: news.worldpres.xyz
   flow: xtls-rprx-vision
-- name: '1789 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0268 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 46.254.18.157
   port: 4443
@@ -867,100 +264,81 @@ proxies:
   client-fingerprint: qq
   servername: st.mycdn.me
   flow: xtls-rprx-vision
-- name: '1804 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.225.74.36
-  port: 443
-  uuid: 59053de5-a704-4cd5-b595-4298745f1fe4
-  udp: true
-  tls: true
-  network: grpc
-  servername: kk-22542220.testkknegr.online
-  grpc-opts:
-    grpc-service-name: vlgrpc
-- name: '1827 | 🇷🇺 Russia | 🏳️ CIDR-MTS | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 91.185.83.24
-  port: 443
-  uuid: a7810e85-0ce5-41b8-9868-c9435618b85e
-  udp: true
-  tls: true
-  servername: mws.gamma-kvn.com
-  flow: xtls-rprx-vision
-- name: '1861 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: files-qzgs.login.opendns.stream
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-  udp: true
-  tls: true
-  network: ws
-  servername: files-qzgs.login.opendns.stream
-- name: '1866 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 188.72.112.1
-  port: 443
-  uuid: 99604a18-30df-473f-9aad-58ac518f904b
-  udp: true
-  tls: true
-  network: xhttp
-  servername: yccdn.cloud.yandex.net
-- name: '1915 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  udp: true
-  tls: true
-  network: ws
-  servername: sw-api.telemetryapi.org
-- name: '1929 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0275 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.183
   port: 443
-  uuid: b2622744-bca9-43d0-9867-76e1dc299100
+  uuid: 2d58f741-eaa2-40ee-9eac-c10461f6155a
   udp: true
   tls: true
   network: ws
   servername: apiws.wytys.ru
-- name: '1943 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0304 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: s1.mymediafamily.com
+  server: 46.243.233.92
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: img.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0306 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 81.94.148.181
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: media.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0317 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.86.147.184
+  port: 10490
+  uuid: 127d5b50-9705-416c-9cef-9149710a45e8
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
+    short-id: '4326'
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: ads.x5.ru
+  flow: xtls-rprx-vision
+- name: '0335 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.233.68
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: static.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0343 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 188.72.112.1
   port: 443
-  uuid: f338a9b2-bb22-485f-a192-7078366ce8b5
+  uuid: 2d58f741-eaa2-40ee-9eac-c10461f6155a
   udp: true
   tls: true
   network: xhttp
-  servername: s1.mymediafamily.com
-- name: '1956 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 170.168.32.125
-  port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0
-    short-id: 6d
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: travel.yandex.ru
-  flow: xtls-rprx-vision
-- name: '1982 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 178.214.125.3
-  port: 443
-  uuid: b7639778-26eb-46a0-b979-c03f5beb4ebc
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
-    short-id: 6172ba9cffe9c22f
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: cdn.tbank.ru
-  flow: xtls-rprx-vision
-- name: '1984 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  servername: toterdo.rigdol.garden
+- name: '0353 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 46.243.233.92
   port: 8443
@@ -974,77 +352,15 @@ proxies:
   client-fingerprint: qq
   servername: img.worldpres.xyz
   flow: xtls-rprx-vision
-- name: '2009 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0355 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 46.243.234.172
-  port: 8443
-  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
-    short-id: 4c2f8435d7555b76
-    support-x25519mlkem768: true
-  client-fingerprint: qq
-  servername: docs.helpscenter.xyz
-  flow: xtls-rprx-vision
-- name: '2020 | 🇬🇧 United Kingdom | 🏳️ SNI-X5 | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 138.124.125.193
-  port: 10444
-  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
-    short-id: 8debcf36f1cc69ff
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: ads.x5.ru
-  flow: xtls-rprx-vision
-- name: '2048 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
+  server: 185.189.195.19
   port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
   tls: true
-  network: raw
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: ef1d3554c652a436
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '2080 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 82.202.182.12
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: dvue8xDyKMWNJELyMBrEYLy5SezehG_FOtDrDl-bVGQ
-    short-id: 9473acb8aaf08627
-    support-x25519mlkem768: true
-  client-fingerprint: qq
-  servername: max.ru
-- name: '2095 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
-  udp: true
-  tls: true
-  reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: b7cd177731793b1e
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
-  flow: xtls-rprx-vision
-- name: '2104 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+- name: '0358 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.190
   port: 52831
@@ -1053,7 +369,16 @@ proxies:
   tls: true
   network: xhttp
   servername: origin.mtrxnet.click
-- name: '2118 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0370 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 188.72.112.1
+  port: 443
+  uuid: 0837c236-226b-4b69-94cf-999192001c02
+  udp: true
+  tls: true
+  network: xhttp
+  servername: ycnl2-n26.subs-sosavpn.ru
+- name: '0374 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.229.9.157
   port: 12319
@@ -1067,7 +392,7 @@ proxies:
   client-fingerprint: firefox
   servername: mob.trust.rumost.top
   flow: xtls-rprx-vision
-- name: '2120 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0375 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 37.18.14.156
   port: 1505
@@ -1083,7 +408,7 @@ proxies:
   servername: iv.kommersant.ru
   grpc-opts:
     grpc-service-name: grpc
-- name: '2154 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0396 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: copperleaf.gerqix.online
   port: 443
@@ -1094,7 +419,65 @@ proxies:
   servername: copperleaf.gerqix.online
   grpc-opts:
     grpc-service-name: glush.de4.v1
-- name: '2157 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0413 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.234.172
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: docs.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0414 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.233.68
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: static.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0415 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.235.172
+  port: 443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: OAW8MtjDM0nnBqOt3bUZLtw23vHFkJ7-Emb7fe6h8ho
+    short-id: 4a8bb8586111eb8d
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: 46.243.235.172
+  flow: xtls-rprx-vision
+- name: '0424 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.234.85
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: docs.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0426 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 188.225.78.86
   port: 443
@@ -1107,16 +490,65 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: firefox
   servername: iv.kommersant.ru
-- name: '2181 | 🌐 Unknown | 🏳️ CIDR-MegaFon | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0428 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: archive.ulmero.xyz
-  port: 443
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  server: 46.243.233.68
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
-  network: xhttp
-  servername: archive.ulmero.xyz
-- name: '2192 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  network: raw
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: static.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0439 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.235.205
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: support.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0447 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 217.19.122.144
+  port: 1505
+  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
+  udp: true
+  tls: true
+  network: grpc
+  reality-opts:
+    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
+    short-id: a5bd715862513387
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: iv.kommersant.ru
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '0462 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: n.polar-tram.online
+  port: 41222
+  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+    short-id: 9c0a9eaa94e8bb22
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  servername: sso.passport.yandex.ru
+- name: '0477 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 46.243.235.172
   port: 443
@@ -1130,7 +562,130 @@ proxies:
   client-fingerprint: firefox
   servername: 46.243.235.172
   flow: xtls-rprx-vision
-- name: '2311 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0481 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.229.9.157
+  port: 12319
+  uuid: 9c4c44fc-e7d6-4d76-a90e-2142b8cf8485
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: 8MkfzciBLCNthnZCV2kGxZqXwbWx3xL95XWnHF3fKRs
+    short-id: 893c7d482c2d1ac0
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: mob.trust.rumost.top
+  flow: xtls-rprx-vision
+- name: '0482 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 188.72.112.1
+  port: 443
+  uuid: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  udp: true
+  tls: true
+  network: xhttp
+  servername: cdn-h2h-nl-1.proffx.ru
+- name: '0495 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.235.205
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: support.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0514 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  udp: true
+  tls: true
+  network: ws
+  servername: help.cs-on.ru
+- name: '0549 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 188.72.112.1
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  tls: true
+  network: xhttp
+  servername: cdnpl.worldfly.io
+- name: '0554 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 188.72.112.1
+  port: 443
+  uuid: 93fd3ba7-ccc3-4f11-bf49-5ea39331f16b
+  udp: true
+  tls: true
+  network: xhttp
+  servername: videofile.rez.bracken-static-fold.net
+- name: '0559 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 78.159.250.249
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: support.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0562 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.178.208.140
+  port: 443
+  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  udp: true
+  tls: true
+  network: ws
+  servername: help.cs-on.ru
+- name: '0593 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: cdnpl.worldfly.io
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  tls: true
+  network: xhttp
+  servername: cdnpl.worldfly.io
+- name: '0612 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.86.145.190
+  port: 52831
+  uuid: 4045e08e-ca6d-41a8-aed8-46205a4a9217
+  udp: true
+  tls: true
+  network: xhttp
+  servername: origin.mtrxnet.click
+- name: '0642 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 37.18.14.156
+  port: 1505
+  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
+  udp: true
+  tls: true
+  network: grpc
+  reality-opts:
+    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
+    short-id: a5bd715862513387
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: iv.kommersant.ru
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '0655 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 188.72.112.1
   port: 443
@@ -1139,66 +694,60 @@ proxies:
   tls: true
   network: xhttp
   servername: yccdn.cloud.yandex.net
-- name: '2319 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0665 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 81.163.22.114
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 46.243.234.172
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-- name: '2326 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  reality-opts:
+    public-key: o-QrksJtRE_UOjwUEAkN_T_3wo8HWXFo5F97BOmzKAw
+    short-id: 4c2f8435d7555b76
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: docs.helpscenter.xyz
+  flow: xtls-rprx-vision
+- name: '0680 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 188.72.112.1
+  server: 188.225.42.83
   port: 443
-  uuid: 7ae5205f-e6c2-45bd-b393-b42c4e1d54f6
-  udp: true
-  tls: true
-  network: xhttp
-  servername: audio.pranker.cc
-- name: '2338 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 178.248.236.229
-  port: 443
-  uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+  uuid: 93fd3ba7-ccc3-4f11-bf49-5ea39331f16b
   udp: true
   tls: true
   network: raw
-  reality-opts:
-    public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-    short-id: d05a120d3506d2cc
-    support-x25519mlkem768: true
   client-fingerprint: firefox
-  servername: 144.hexdey.com
+  servername: cdn-3f233a.wl5.streamvale.net
   flow: xtls-rprx-vision
-- name: '2341 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0683 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 82.202.182.32
-  port: 5269
-  uuid: 0d4807a7-260b-4d66-a71e-5e793c46c66e
+  server: 81.94.148.181
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
   reality-opts:
-    public-key: meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA
-    short-id: 4b198dc3bfffb7af
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
     support-x25519mlkem768: true
   client-fingerprint: qq
-  servername: max.ru
-- name: '2359 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  servername: media.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0728 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 87.199.205.28
-  port: 443
-  uuid: 501a2da5-cb22-4a3f-915e-e3b821d1d62d
+  server: 78.159.245.109
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
   reality-opts:
-    public-key: W-9zyiOq287RtXVTZlTFbSDJ0Mx8joyBLJoA7ZE7eBw
-    short-id: a9c11b06829163c9
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
     support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: vkvd754.okcdn.ru
+  client-fingerprint: qq
+  servername: news.worldpres.xyz
   flow: xtls-rprx-vision
-- name: '2366 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0729 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.147.184
   port: 10490
@@ -1212,30 +761,90 @@ proxies:
   client-fingerprint: firefox
   servername: ads.x5.ru
   flow: xtls-rprx-vision
-- name: '2372 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0732 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: sw-api.telemetryapi.org
-  port: 443
-  uuid: 6bd1d88f-0a26-4d21-b325-15d85120b883
-  udp: true
-  tls: true
-  network: ws
-  servername: sw-api.telemetryapi.org
-- name: '2382 | 🇮🇹 Italy | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 179.255.190.88
-  port: 443
-  uuid: 148917bd-0b37-42b8-98f4-aa94ca73e75a
+  server: 46.254.18.157
+  port: 4443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   udp: true
   tls: true
   reality-opts:
-    public-key: tp7awfnKLbhIDkdYlT7Avf-SfUwt7ncX5oyWS5wQmR0
-    short-id: 065861068f65e954
+    public-key: rEd6r4357AWQsw18QD15zCc2NfhGNHHxyPXpFWNslB4
+    short-id: e2db7aabfb2586b1
     support-x25519mlkem768: true
-  client-fingerprint: safari
-  servername: travel.yandex.ru
+  client-fingerprint: qq
+  servername: st.mycdn.me
   flow: xtls-rprx-vision
-- name: '2413 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0733 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 37.18.14.156
+  port: 1505
+  uuid: cdb0d0b3-9a61-4bdc-b2be-0119e4471f54
+  udp: true
+  tls: true
+  network: grpc
+  reality-opts:
+    public-key: 5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw
+    short-id: a5bd715862513387
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: iv.kommersant.ru
+  grpc-opts:
+    grpc-service-name: grpc
+- name: '0745 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 46.243.234.91
+  port: 8443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: pQitrPDAtjMuwILvXvfCgyzg1lD2FI56xZGqrzC7ABY
+    short-id: 2ad1cc63d9beec33
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: static.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0749 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 159.194.229.179
+  port: 443
+  uuid: de541dcc-653b-42a9-9609-ce3646cb81d1
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
+    short-id: '00000000'
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: static.rutube.ru
+  flow: xtls-rprx-vision
+- name: '0757 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 81.94.148.242
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: media.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0771 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: cdn.oldertown.ru
+  port: 443
+  uuid: 29777784-b5ad-4e2a-be7b-335f033ab97c
+  udp: true
+  tls: true
+  network: xhttp
+  servername: cdn.oldertown.ru
+- name: '0786 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.229.9.157
   port: 12319
@@ -1248,6 +857,31 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: firefox
   servername: mob.trust.rumost.top
+  flow: xtls-rprx-vision
+- name: '0800 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 81.94.148.6
+  port: 5443
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  udp: true
+  tls: true
+  network: raw
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+    support-x25519mlkem768: true
+  client-fingerprint: qq
+  servername: media.worldpres.xyz
+  flow: xtls-rprx-vision
+- name: '0805 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 91.218.231.130
+  port: 443
+  uuid: b47f3e9d-7b0a-40fe-b650-1201ab6d1ebe
+  udp: true
+  tls: true
+  client-fingerprint: firefox
+  servername: smartcaptcha.yandexcloud.net
   flow: xtls-rprx-vision
 tun:
   enable: true
@@ -1333,115 +967,75 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0009 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0055 | 🇷🇺 Russia | 🏳️ CIDR-CloudRu | VLESS | TG: @YoutubeUnBlockRu'
-  - '0080 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0086 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0101 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '0106 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0177 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0187 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0212 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '0233 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0347 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '0358 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '0375 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
-  - '0376 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0380 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0385 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0405 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '0428 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0448 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0478 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '0488 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '0494 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0503 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0504 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0547 | 🇷🇺 Russia | 🏳️ CIDR-MTS | VLESS | TG: @YoutubeUnBlockRu'
-  - '0559 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
-  - '0605 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
-  - '0641 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0651 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0712 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0730 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0749 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0790 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
-  - '0797 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '0803 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '0834 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
-  - '0837 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0850 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0859 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '0870 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0879 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0888 | 🇫🇷 France | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0903 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '0959 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '0997 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '1027 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1053 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1060 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '1072 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1074 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '1127 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1145 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1151 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '1175 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1185 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1227 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1274 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1297 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1300 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1356 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1362 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1377 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '1383 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '1418 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1420 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '1422 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  - '1461 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1473 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '1491 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  - '1534 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1542 | 🇳🇱 Netherlands | 🏳️ SNI-VK | HYSTERIA2 | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1550 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1589 | 🇫🇮 Finland | 🏳️ SNI-VK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1609 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | TG: @YoutubeUnBlockRu'
-  - '1653 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1763 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1789 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
-  - '1804 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '1827 | 🇷🇺 Russia | 🏳️ CIDR-MTS | VLESS | TG: @YoutubeUnBlockRu'
-  - '1861 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1866 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1915 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '1929 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1943 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '1956 | 🇺🇸 USA | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1982 | 🇪🇪 Estonia | 🏳️ SNI-Tinkoff | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1984 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '2009 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '2020 | 🇬🇧 United Kingdom | 🏳️ SNI-X5 | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2048 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2080 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  - '2095 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2104 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '2118 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
-  - '2120 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '2154 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '2157 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
-  - '2181 | 🌐 Unknown | 🏳️ CIDR-MegaFon | VLESS | TG: @YoutubeUnBlockRu'
-  - '2192 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
-  - '2311 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
-  - '2319 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
-  - '2326 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2338 | 🇷🇺 Russia | 🏳️ CIDR-HLL | VLESS | TG: @YoutubeUnBlockRu'
-  - '2341 | 🇷🇺 Russia | 🏳️ SNI-MAX | VLESS | TG: @YoutubeUnBlockRu'
-  - '2359 | 🇳🇱 Netherlands | 🏳️ SNI-OK | VLESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2366 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
-  - '2372 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
-  - '2382 | 🇮🇹 Italy | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2413 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  - '0035 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0097 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0100 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0103 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0105 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+  - '0120 | 🌐 Unknown | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+  - '0122 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0134 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+  - '0138 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0139 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0146 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0165 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0177 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0211 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0215 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0230 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0239 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0258 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  - '0266 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0268 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+  - '0275 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0304 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0306 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0317 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+  - '0335 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0343 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0353 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0355 | 🇷🇺 Russia | 🏳️ CIDR-Selectel | VLESS | TG: @YoutubeUnBlockRu'
+  - '0358 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0370 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0374 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  - '0375 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0396 | 🌐 Unknown | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+  - '0413 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0414 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0415 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0424 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0426 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+  - '0428 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0439 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0447 | 🇩🇪 Germany | 🏳️ CIDR-Beeline | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0462 | 🇦🇲 Armenia | 🏳️ SNI-Yandex | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0477 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0481 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  - '0482 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0495 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0514 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+  - '0549 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0554 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0559 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0562 | 🇷🇺 Russia | 🏳️ CIDR-DDoSGuard | VLESS | TG: @YoutubeUnBlockRu'
+  - '0593 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0612 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0642 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0655 | 🇷🇺 Russia | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0665 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0680 | 🇷🇺 Russia | 🏳️ CIDR-TimeWeb | VLESS | TG: @YoutubeUnBlockRu'
+  - '0683 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0728 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0729 | 🇷🇺 Russia | 🏳️ SNI-X5 | VLESS | TG: @YoutubeUnBlockRu'
+  - '0732 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
+  - '0733 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0745 | 🇷🇺 Russia | 🏳️ CIDR-CDNetworks | VLESS | TG: @YoutubeUnBlockRu'
+  - '0749 | 🇷🇺 Russia | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+  - '0757 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0771 | 🌐 Unknown | 🏳️ CIDR-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0786 | 🇷🇺 Russia | 🏳️ CIDR-Citytelecom | VLESS | TG: @YoutubeUnBlockRu'
+  - '0800 | 🇳🇱 Netherlands | 🏳️ CIDR-CDNetworks | VLESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0805 | 🇷🇺 Russia | 🏳️ CIDR-EuroByte | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
