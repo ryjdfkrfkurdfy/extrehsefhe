@@ -6,7 +6,7 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0324 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0329 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.55
   port: 10468
@@ -20,6 +20,34 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: firefox
   servername: wn-fr47.static-s3.org
+  flow: xtls-rprx-vision
+- name: '1581 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.86.145.214
+  port: 12349
+  uuid: de587e69-c294-4c6f-b529-0f40607b8838
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
+    short-id: c9f29eea
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: ligastavok.ru
+  flow: xtls-rprx-vision
+- name: '1714 | 🌐 Unknown | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: dsafdsdfg.whitenw.net
+  port: 12349
+  uuid: de587e69-c294-4c6f-b529-0f40607b8838
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
+    short-id: c9f29eea
+    support-x25519mlkem768: true
+  client-fingerprint: edge
+  servername: ligastavok.ru
   flow: xtls-rprx-vision
 tun:
   enable: true
@@ -105,7 +133,9 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0324 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0329 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1581 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1714 | 🌐 Unknown | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
