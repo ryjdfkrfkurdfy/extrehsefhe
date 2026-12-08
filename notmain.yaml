@@ -8,12 +8,13 @@ tcp-concurrent: true
 proxies:
 - name: https://t.me/YoutubeUnBlockRu
   type: vless
-  server: 188.114.97.6
-  port: 8080
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  server: 188.114.98.0
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
   udp: true
-  tls: false
+  tls: true
   network: ws
+  servername: content.plumstatic.com
 tun:
   enable: true
   stack: system
