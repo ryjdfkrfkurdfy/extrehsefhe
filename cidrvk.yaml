@@ -6,7 +6,21 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0113 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0042 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: sub-edge-18-1g.whitenw.net
+  port: 10458
+  uuid: 1962ec0b-becc-418b-ada4-b459738e909a
+  udp: true
+  tls: true
+  network: xhttp
+  reality-opts:
+    public-key: NcusujNOLaj9kiNIAMzg3BKdb3WYXMdkCgfeNHyie1E
+    short-id: 67ca97db5f330f5f
+    support-x25519mlkem768: true
+  client-fingerprint: randomized
+  servername: max.ru
+- name: '0117 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 5.188.142.32
   port: 443
@@ -21,7 +35,7 @@ proxies:
   client-fingerprint: firefox
   servername: share.zhaopn.xyz
   flow: xtls-rprx-vision
-- name: '0194 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0201 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: node-200-09.whitenetwork.cloud
   port: 7448
@@ -35,7 +49,17 @@ proxies:
   client-fingerprint: firefox
   servername: node-200-09.whitenetwork.cloud
   flow: xtls-rprx-vision
-- name: '1326 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0827 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 213.219.212.164
+  port: 80
+  uuid: 06faca2b-ccae-45c1-9b3a-5e927dc08efb
+  udp: true
+  tls: true
+  network: raw
+  servername: de.drom-buy.help
+  flow: xtls-rprx-vision
+- name: '1393 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 5.188.142.32
   port: 443
@@ -133,9 +157,11 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0113 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '0194 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1326 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0042 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0117 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0201 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0827 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1393 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
