@@ -6,7 +6,7 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '1044 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '1066 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: sub-edge-12-1g.xrent.cloud
   port: 11451
@@ -20,7 +20,7 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   servername: passport.yandex.ru
-- name: '1243 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '1269 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.62
   port: 12916
@@ -29,6 +29,25 @@ proxies:
   tls: true
   client-fingerprint: firefox
   servername: static.lemanapro.ru
+  flow: xtls-rprx-vision
+- name: '1422 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 213.219.212.164
+  port: 80
+  uuid: ba7c789f-cb86-474a-a765-d3fc1465faf9
+  udp: true
+  tls: true
+  servername: de.drom-buy.help
+  flow: xtls-rprx-vision
+- name: '1653 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 213.219.212.164
+  port: 80
+  uuid: ba7c789f-cb86-474a-a765-d3fc1465faf9
+  udp: true
+  tls: true
+  network: raw
+  servername: de.drom-buy.help
   flow: xtls-rprx-vision
 tun:
   enable: true
@@ -114,8 +133,10 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '1044 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1243 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1066 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1269 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1422 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1653 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
