@@ -6,16 +6,31 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0482 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0518 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: 185.86.145.82
-  port: 52831
-  uuid: a3bacd3f-6434-4006-808d-336f8559b807
+  server: 212.233.90.107
+  port: 443
+  uuid: 7391251d-3794-4065-bdb1-45a731bcd38a
   udp: true
   tls: true
   network: xhttp
-  servername: origin.mtrxnet.click
-- name: '1102 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
+  reality-opts:
+    public-key: E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4
+    short-id: fd1b
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: www.amd.com
+- name: '0542 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 213.219.212.164
+  port: 80
+  uuid: ba7c789f-cb86-474a-a765-d3fc1465faf9
+  udp: true
+  tls: true
+  network: raw
+  servername: de.drom-buy.help
+  flow: xtls-rprx-vision
+- name: '0836 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.62
   port: 12928
@@ -30,61 +45,22 @@ proxies:
   client-fingerprint: firefox
   servername: api.vk.ru
   flow: xtls-rprx-vision
-- name: '1443 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0900 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
-  server: sub-edge-12-1g.xrent.cloud
-  port: 11451
-  uuid: cd8c57f3-be88-49bc-ba4a-a21b8068da73
+  server: 185.86.145.82
+  port: 52831
+  uuid: a3bacd3f-6434-4006-808d-336f8559b807
   udp: true
   tls: true
   network: xhttp
-  reality-opts:
-    public-key: kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10
-    short-id: f28145401b4f633a
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  servername: passport.yandex.ru
-- name: '1614 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 212.233.90.107
-  port: 443
-  uuid: 7391251d-3794-4065-bdb1-45a731bcd38a
-  udp: true
-  tls: true
-  network: xhttp
-  reality-opts:
-    public-key: E117U_Otd3wOQ5Vzc6HuwfyT63PhLVchYdVgW0WgQS4
-    short-id: fd1b
-    support-x25519mlkem768: true
-  client-fingerprint: firefox
-  servername: www.amd.com
-- name: '1728 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 185.86.145.62
-  port: 12916
-  uuid: 08084ac5-0301-499c-8ab9-ddfde6707808
-  udp: true
-  tls: true
-  client-fingerprint: firefox
-  servername: static.lemanapro.ru
-  flow: xtls-rprx-vision
-- name: '1919 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  servername: origin.mtrxnet.click
+- name: '1069 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 213.219.212.164
   port: 80
   uuid: ba7c789f-cb86-474a-a765-d3fc1465faf9
   udp: true
   tls: true
-  servername: de.drom-buy.help
-  flow: xtls-rprx-vision
-- name: '2257 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  type: vless
-  server: 213.219.212.164
-  port: 80
-  uuid: ba7c789f-cb86-474a-a765-d3fc1465faf9
-  udp: true
-  tls: true
-  network: raw
   servername: de.drom-buy.help
   flow: xtls-rprx-vision
 tun:
@@ -171,13 +147,11 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0482 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1102 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1443 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1614 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1728 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1919 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '2257 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0518 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0542 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0836 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0900 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1069 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
