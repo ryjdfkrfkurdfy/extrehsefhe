@@ -6,50 +6,56 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0002 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0018 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 38.143.66.142
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: bywxdhirqkjj8xaz.v.3dns.vip
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  servername: xmfhlpy.com
-- name: '0004 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  network: ws
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+- name: '0023 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 162.251.61.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0005 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
-    headers: {}
-- name: '0023 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: '0024 | 🇳🇱 Netherlands | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 209.38.42.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
-  network: raw
-- name: '0038 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  tls: true
+  servername: xmfhlpy.com
+- name: '0057 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 172.111.36.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '0074 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
   server: riality-germany4-cc.gamelip.ir
   port: 110
@@ -58,9 +64,53 @@ proxies:
   cipher: auto
   udp: true
   tls: false
-- name: '0049 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0094 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 23.150.152.65
+  server: guanwang.awsno.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '0122 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 104.26.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '0147 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: guanwang.awsno.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: '0169 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 38.91.100.16
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,29 +118,22 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '0069 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0183 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 167.88.63.47
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 172.64.229.21
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  network: raw
-  servername: xmfhlpy.com
-- name: '0082 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.143.66.142
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: raw
-  servername: xmfhlpy.com
-- name: '0102 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '0199 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
   server: 104.18.42.163
   port: 443
@@ -105,23 +148,23 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: '0104 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0242 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 168.138.43.75
+  server: 104.16.0.1
   port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   network: ws
   ws-opts:
-    path: /cctv13.m3u8
+    path: /ws?ed=2048
     headers:
-      Host: jp01.a0a.xyz
-- name: '0105 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+      Host: vmess.lbw666.dpdns.org
+- name: '0256 | 🇸🇪 Sweden | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 91.134.35.72
+  server: 138.199.55.230
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -129,26 +172,35 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '0114 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0262 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  server: 45.131.4.255
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
-- name: '0120 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
+  tls: true
   network: ws
-- name: '0165 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  ws-opts:
+    path: /lMnsZUN4/?ed
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: '0302 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: chatgpt.com
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: '0311 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
   server: us032019.ssgreen.org
   port: 443
@@ -162,24 +214,51 @@ proxies:
   ws-opts:
     path: /wes
     headers: {}
-- name: '0170 | 🇦🇹 Austria | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0347 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: avgobeat.org
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: ws
+- name: '0397 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+- name: '0425 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: cf.090227.xyz
   port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   network: ws
-  servername: avgobeat.org
   ws-opts:
-    path: /linkvws
+    path: /ws
     headers:
-      Host: avgobeat.org
-- name: '0192 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+      Host: vmess.lbw666.dpdns.org
+- name: '0477 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 104.26.0.1
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+- name: '0544 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: cf.877771.xyz
   port: 443
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -191,46 +270,31 @@ proxies:
   ws-opts:
     path: /ws
     headers: {}
-- name: '0204 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
+- name: '0576 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 91.102.127.131
-  port: 443
-  uuid: 5d1528fd-3bf5-4948-8a76-24cd11bf1465
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
   cipher: auto
   udp: true
   tls: false
-- name: '0278 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 204.28.128.85
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
   network: ws
-  servername: avgobeat.org
   ws-opts:
-    path: /linkvws
+    path: /
     headers: {}
-- name: '0311 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0619 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 217.142.138.61
+  port: 80
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: '0331 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  tls: false
+- name: '0651 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 104.18.0.1
+  server: 188.114.97.6
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -239,20 +303,20 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws?ed
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: '0380 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0656 | 🇮🇹 Italy | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 38.22.17.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 104.105.80.64
+  port: 8082
+  uuid: a04c3669-2855-1520-b327-d9c09b0c4784
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0381 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  tls: false
+  network: httpupgrade
+- name: '0696 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
   server: 84.17.41.2
   port: 18000
@@ -261,21 +325,35 @@ proxies:
   cipher: auto
   udp: true
   tls: false
-- name: '0410 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0719 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  server: 172.111.36.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '0730 | 🇲🇾 Malaysia | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 47.250.135.244
+  port: 10000
+  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
   alterId: 0
   cipher: auto
   udp: true
   tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: none
-- name: '0418 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0750 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+- name: '0774 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
   server: 167.88.63.37
   port: 1270
@@ -285,672 +363,7 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '0463 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '0466 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.22.17.64
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0478 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '0481 | 🇨🇳 HongKong | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-- name: '0492 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: us032019.ssgreen.org
-  port: 443
-  uuid: 8721838b-13ce-446b-b7d9-06fdd41a4bb0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /wes
-    headers: {}
-- name: '0497 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 62.60.217.179
-  port: 7777
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /Q61sS17DDeoyPIpT8hezRjnHxXeQobbfiuuolOY
-    headers: {}
-- name: '0516 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '0519 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.95.49
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0542 | 🇩🇪 Germany | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 23.165.200.150
-  port: 52080
-  uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: http
-- name: '0547 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0548 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '0551 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: belkin-techniques-handed-gdp.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: belkin-techniques-handed-gdp.trycloudflare.com
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: belkin-techniques-handed-gdp.trycloudflare.com
-- name: '0574 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '0575 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: cf.0sm.com
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: '0596 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.64.80.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0598 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8?ed
-    headers:
-      Host: guanwang.awsno.com
-- name: '0632 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0646 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: raw
-- name: '0658 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: none
-- name: '0661 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.114.97.6
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws?ed
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '0691 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0695 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.36.126
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0701 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.107.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0706 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '0715 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: '0721 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.143.80
-  port: 48111
-  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: raw
-- name: '0723 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0724 | 🇦🇹 Austria | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0727 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.26.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '0734 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.77.77
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: '0754 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.100.16
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0766 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: '0772 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.38.246
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0778 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0784 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0787 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.21.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0788 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.21.57.84
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0819 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: chatgpt.com
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0825 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '0841 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: geforce-rtx.simproonline.biz.tr
-  port: 285
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: xhttp
-  servername: asus-rogstrix.simproonline.biz.tr
-- name: '0867 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers: {}
-- name: '0891 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '0895 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 66.163.125.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0916 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 169.197.142.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0964 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '0967 | 🇧🇷 Brazil | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0987 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '0992 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1007 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 217.142.138.61
-  port: 80
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1011 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 62.60.217.179
-  port: 8889
-  uuid: 27848739-7e62-4138-9fd3-938a63964b6b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1018 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.114.97.6
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws?ed
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '1032 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers: {}
-- name: '1033 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 66.163.125.149
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1042 | 🇳🇱 Netherlands | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.166.81.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1043 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.64.138.135
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1045 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: raw
-  servername: xmfhlpy.com
-- name: '1051 | 🇰🇿 Kazakhstan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.107.234.57
-  port: 80
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 38.107.234.57
-- name: '1078 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0794 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
   server: 172.67.190.164
   port: 443
@@ -965,62 +378,71 @@ proxies:
     path: /hls/cctv5phd.m3u8
     headers:
       Host: guanwang.awsno.com
-- name: '1112 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0871 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 178.105.180.142
-  port: 4443
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  server: 84.17.41.2
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
   tls: false
-- name: '1115 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '0877 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1138 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.114.99.137
+  server: 172.64.229.21
   port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   network: ws
-  servername: guanwang.awsno.com
   ws-opts:
-    path: /hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    path: /ws?ed=2048
     headers:
-      Host: guanwang.awsno.com
-- name: '1144 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+      Host: vmess.lbw666.dpdns.org
+- name: '0890 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: geforce-rtx.simproonline.biz.tr
-  port: 285
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '0923 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: us032019.ssgreen.org
+  port: 443
+  uuid: 8721838b-13ce-446b-b7d9-06fdd41a4bb0
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  network: xhttp
-  servername: asus-rogstrix.simproonline.biz.tr
-- name: '1154 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  network: ws
+  ws-opts:
+    path: /wes
+    headers: {}
+- name: '0942 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 162.251.62.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 47.86.90.31
+  port: 443
+  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  servername: xmfhlpy.com
-- name: '1167 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  network: ws
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  ws-opts:
+    path: /ws-vmess
+    headers: {}
+- name: '0955 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
   server: 83.147.19.242
   port: 8448
@@ -1034,9 +456,51 @@ proxies:
     path: /xray/vmess
     headers:
       Host: google.com
-- name: '1197 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '0975 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 162.251.62.44
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '0994 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 129.146.77.248
+  port: 39495
+  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers: {}
+- name: '1005 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: belkin-techniques-handed-gdp.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: belkin-techniques-handed-gdp.trycloudflare.com
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: belkin-techniques-handed-gdp.trycloudflare.com
+- name: '1026 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 162.251.62.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1044,18 +508,50 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- name: '1205 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+- name: '1045 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: geforce-rtx.simproonline.biz.tr
-  port: 285
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
+  server: 104.16.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
-  network: xhttp
-  servername: asus-rogstrix.simproonline.biz.tr
-- name: '1248 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: '1094 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 172.64.80.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers: {}
+- name: '1095 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8?ed
+    headers:
+      Host: guanwang.awsno.com
+- name: '1119 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
   server: bywxdhirqkjj8xaz.v.3dns.vip
   port: 443
@@ -1068,17 +564,7 @@ proxies:
   ws-opts:
     path: /ws-vmess
     headers: {}
-- name: '1249 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.110.1.246
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: raw
-- name: '1258 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+- name: '1134 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
   type: vmess
   server: us032019.ssgreen.org
   port: 443
@@ -1092,278 +578,9 @@ proxies:
   ws-opts:
     path: /wes
     headers: {}
-- name: '1267 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+- name: '1140 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: geforce-rtx.simproonline.biz.tr
-  port: 285
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: xhttp
-  servername: asus-rogstrix.simproonline.biz.tr
-- name: '1271 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: news.zoom.us
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: matrix.phonicsindia.mobi
-- name: '1322 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1325 | 🇳🇱 Netherlands | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1332 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: bywxdhirqkjj8xaz.v.3dns.vip
-  port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: '1337 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: '1338 | 🇳🇱 Netherlands | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 209.38.42.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1341 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 141.193.213.21
-  port: 8443
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: matrix.phonicsindia.mobi
-- name: '1366 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: '1372 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.36.137
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1373 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 167.88.63.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: raw
-  servername: xmfhlpy.com
-- name: '1376 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-- name: '1387 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.107.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1391 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: uk01a.anyco.vip
-  port: 443
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: uk01a.anyco.vip
-  ws-opts:
-    path: /ccLS/fsldse_192.m3u8
-    headers:
-      Host: www.bing.com
-- name: '1397 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 154.9.249.77
-  port: 20244
-  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /b085d8e6
-    headers:
-      Host: 154.9.249.77
-- name: '1400 | 🇸🇬 Singapore | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 13.140.68.94
-  port: 80
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /@nkka404
-    headers: {}
-- name: '1408 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.107.226.5
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1413 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.64.147.239
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: '1415 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1423 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 169.197.142.22
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1424 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.114.96.3
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '1440 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: 129.146.77.248
-- name: '1442 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.106.159
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1448 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: cf.0sm.com
+  server: 104.17.147.222
   port: 80
   uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
@@ -1372,333 +589,43 @@ proxies:
   tls: false
   network: ws
   ws-opts:
-    path: /ws?ed=2048
+    path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: '1457 | 🇸🇪 Sweden | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+- name: '1159 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 138.199.55.230
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1474 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.107.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1482 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-- name: '1493 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 134.195.196.211
+  server: 23.162.200.198
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
   tls: false
-- name: '1494 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+- name: '1187 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 216.106.182.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 195.133.135.238
+  port: 10086
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
   udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1498 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  tls: false
+  network: raw
+- name: '1210 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
-  server: 185.177.229.95
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1500 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1504 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1507 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 169.197.141.159
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: avgobeat.org
-  ws-opts:
-    path: /linkvws
-    headers: {}
-- name: '1512 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-- name: '1536 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 188.114.99.137
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '1542 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.106.182
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1555 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.251.60.97
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1557 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1570 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 57.129.132.223
+  server: 188.114.97.6
   port: 80
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   network: ws
   ws-opts:
-    path: /vmess/
+    path: /ws?ed
     headers:
-      Host: google.com
-- name: '1575 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1584 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.95.3
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1588 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.128.66.241
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1640 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.128.66.249
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1641 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 167.88.63.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1642 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1647 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1682 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.84.201.53
-  port: 32080
-  uuid: 2d8f4b86-93e5-449d-834e-fd026ad38579
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /QQqun-737805443
-    headers: {}
-- name: '1684 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.64.138.187
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1694 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 216.106.182.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1718 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.22.17.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1737 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.36.123
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1747 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1754 | 🇲🇾 Malaysia | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 47.250.135.244
-  port: 10000
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1765 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.251.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1775 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: none
-- name: '1787 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+      Host: vmess.lbw666.dpdns.org
+- name: '1220 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
   type: vmess
   server: chatgpt.com
   port: 8443
@@ -1713,586 +640,6 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: '1825 | 🇸🇬 Singapore | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1834 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1869 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '1872 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1873 | 🇨🇱 Chile | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 170.239.86.176
-  port: 40708
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /arki
-    headers: {}
-- name: '1885 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: '1898 | 🇨🇳 HongKong | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-- name: '1899 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.251.62.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '1912 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1915 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.27.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: '1932 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '1959 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '1961 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '2026 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: raw
-- name: '2028 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 204.12.225.226
-  port: 443
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: avgobeat.org
-  ws-opts:
-    path: /linkvws
-    headers: {}
-- name: '2057 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: in-152.67.8.205-0179 | 0.0mb
-- name: '2058 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: '2062 | 🇩🇪 Germany | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 193.108.119.87
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2086 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 152.67.8.205
-- name: '2101 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.38.246
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2114 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 45.131.4.255
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/?ed
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: '2119 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: raw
-- name: '2122 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 162.251.62.31
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2154 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.85.46
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '2156 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-- name: '2177 | 🇸🇪 Sweden | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2179 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 167.88.63.47
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2228 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '2241 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.36.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2258 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: cf.877771.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers: {}
-- name: '2278 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 161.118.136.62
-  port: 23620
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- name: '2289 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '2305 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.154.61.196
-  port: 800
-  uuid: a915b1d6-cf28-4dc8-e4b4-e09c48c37ec0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-- name: '2306 | 🇬🇧 United Kingdom | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 142.202.51.42
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2321 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.74.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2327 | 🇮🇹 Italy | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.105.80.64
-  port: 8082
-  uuid: a04c3669-2855-1520-b327-d9c09b0c4784
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: httpupgrade
-- name: '2332 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.26.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: '2385 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2414 | 🇬🇧 United Kingdom | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 149.7.16.228
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2440 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 38.91.107.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2473 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers: {}
-- name: '2490 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers: {}
-- name: '2493 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 47.86.90.31
-  port: 443
-  uuid: 234a80412b4d44a3a8d8523cbfd58dc4
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers: {}
-- name: '2509 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 132.145.80.230
-  port: 80
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers: {}
-- name: '2520 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 129.146.77.248
-  port: 39495
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers: {}
-- name: '2555 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 172.111.146.64
-  port: 80
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: zoom.us
-- name: '2558 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 104.24.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  network: ws
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers: {}
-- name: '2574 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 156.245.232.239
-  port: 35043
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers: {}
-- name: '2607 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 67.220.74.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- name: '2610 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  type: vmess
-  server: 195.133.135.238
-  port: 10086
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
 tun:
   enable: true
   stack: system
@@ -2377,205 +724,57 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0002 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0004 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0005 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0023 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0038 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0049 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0069 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0082 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0102 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0104 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0105 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0114 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0120 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0165 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0170 | 🇦🇹 Austria | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0192 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0204 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
-  - '0278 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0311 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0331 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0380 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0381 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0410 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0418 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0463 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0466 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0478 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0481 | 🇨🇳 HongKong | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0492 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0497 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0516 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0519 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0542 | 🇩🇪 Germany | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0547 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0548 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0551 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0574 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0575 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0596 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0598 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0632 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0646 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0658 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0661 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0691 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0695 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0701 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0706 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0715 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0721 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0723 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0724 | 🇦🇹 Austria | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0727 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0734 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0754 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0766 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0772 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0778 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0784 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0787 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0788 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0819 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0825 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0841 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '0867 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0891 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0895 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '0916 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0964 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '0967 | 🇧🇷 Brazil | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0987 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '0992 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1007 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1011 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1018 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1032 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1033 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1042 | 🇳🇱 Netherlands | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1043 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1045 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1051 | 🇰🇿 Kazakhstan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1078 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1112 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1115 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1138 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1144 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1154 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1167 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1197 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1205 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1248 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1249 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1258 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1267 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1271 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1322 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1325 | 🇳🇱 Netherlands | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1332 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1337 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1338 | 🇳🇱 Netherlands | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1341 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1366 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1372 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1373 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1376 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  - '1387 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1391 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '1397 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1400 | 🇸🇬 Singapore | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1408 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1413 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1415 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1423 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1424 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1440 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1442 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1448 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1457 | 🇸🇪 Sweden | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1474 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1482 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1493 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1494 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1498 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1500 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1504 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1507 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1512 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1536 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1542 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1555 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1557 | 🇫🇷 France | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1570 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1575 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1584 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1588 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1640 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1641 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1642 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1647 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1682 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1684 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1694 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1718 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1737 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1747 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1754 | 🇲🇾 Malaysia | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1765 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1775 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1787 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1825 | 🇸🇬 Singapore | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1834 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1869 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1872 | 🇩🇪 Germany | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1873 | 🇨🇱 Chile | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1885 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1898 | 🇨🇳 HongKong | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1899 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1912 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '1915 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '1932 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1959 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '1961 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2026 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2028 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2057 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2058 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '2062 | 🇩🇪 Germany | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2086 | 🇮🇳 India | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2101 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2114 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
-  - '2119 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2122 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2154 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2156 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2177 | 🇸🇪 Sweden | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2179 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2228 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2241 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2258 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
-  - '2278 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2289 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '2305 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2306 | 🇬🇧 United Kingdom | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2321 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2327 | 🇮🇹 Italy | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2332 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '2385 | 🇫🇷 France | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2414 | 🇬🇧 United Kingdom | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2440 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2473 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2490 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2493 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  - '2509 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2520 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2555 | 🇯🇵 Japan | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
-  - '2558 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
-  - '2574 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
-  - '2607 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
-  - '2610 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0018 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0023 | 🇯🇵 Japan | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0024 | 🇳🇱 Netherlands | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0057 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0074 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0094 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0122 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '0147 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0169 | 🇺🇸 USA | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0183 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '0199 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '0242 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0256 | 🇸🇪 Sweden | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0262 | 🇮🇷 Iran | VMESS | TG: @YoutubeUnBlockRu'
+  - '0302 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0311 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0347 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0397 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0425 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0477 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0544 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0576 | 🇰🇷 South Korea | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0619 | 🇰🇷 South Korea | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0651 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0656 | 🇮🇹 Italy | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0696 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0719 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0730 | 🇲🇾 Malaysia | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0750 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0774 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0794 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0871 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0877 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '0890 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '0923 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '0942 | 🇨🇳 HongKong | VMESS | TG: @YoutubeUnBlockRu'
+  - '0955 | 🇬🇧 United Kingdom | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '0975 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '0994 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '1005 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '1026 | 🇺🇸 USA | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '1045 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '1094 | ☁️ Cloudflare | VMESS | TG: @YoutubeUnBlockRu'
+  - '1095 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '1119 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '1134 | 🌐 Unknown | VMESS | TG: @YoutubeUnBlockRu'
+  - '1140 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '1159 | 🇨🇦 Canada | VMESS | 📺 YT | TG: @YoutubeUnBlockRu'
+  - '1187 | 🇸🇬 Singapore | VMESS | 📺 YT | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '1210 | ☁️ Cloudflare | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
+  - '1220 | 🌐 Unknown | VMESS | 🔐 Stable | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
