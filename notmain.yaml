@@ -8,22 +8,13 @@ tcp-concurrent: true
 proxies:
 - name: https://t.me/YoutubeUnBlockRu
   type: vless
-  server: 185.178.208.167
+  server: 104.21.79.7
   port: 443
-  uuid: 2ddb9a85-41c8-0001-9af3-82a720c82763
+  uuid: 9f0ae76a-6afb-4ac4-b545-1a25f01d594e
   udp: true
   tls: true
-  network: ws
-  servername: bioton-trade.ru
-- name: VLESS-185.178.208.167
-  type: vless
-  server: 185.178.208.167
-  port: 443
-  uuid: 32e4d838-71fa-0001-93d3-5047c0550eb0
-  udp: true
-  tls: true
-  network: ws
-  servername: bioton-trade.ru
+  network: xhttp
+  servername: n1.x99999999x-s.kdns.fr
 tun:
   enable: true
   stack: system
@@ -109,7 +100,6 @@ proxy-groups:
   proxies:
   - ⚡️ Авто
   - https://t.me/YoutubeUnBlockRu
-  - VLESS-185.178.208.167
 - name: 📺 Youtube
   type: select
   hidden: true
