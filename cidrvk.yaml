@@ -6,7 +6,7 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0807 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0817 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 212.233.90.107
   port: 443
@@ -20,7 +20,7 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: firefox
   servername: www.amd.com
-- name: '1142 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '1153 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: sub-edge-12-1g.xrent.cloud
   port: 11451
@@ -34,7 +34,7 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   servername: passport.yandex.ru
-- name: '1190 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '1202 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.82
   port: 52831
@@ -43,6 +43,20 @@ proxies:
   tls: true
   network: xhttp
   servername: origin.mtrxnet.click
+- name: '1244 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: spruce.gaznw.my
+  port: 443
+  uuid: 61e581a9-9f14-4c16-9048-aa5857b36ec3
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: ejbzKnJoNSYWWIcDgo9Ghy-lQvjsp3QQFAGKDaFQbUo
+    short-id: 624ed7c00c61576b
+    support-x25519mlkem768: true
+  client-fingerprint: firefox
+  servername: hel.mtmajestic.space
+  flow: xtls-rprx-vision
 tun:
   enable: true
   stack: system
@@ -127,9 +141,10 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0807 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1142 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '1190 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0817 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1153 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1202 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  - '1244 | 🌐 Unknown | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
