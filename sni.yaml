@@ -16,7 +16,7 @@ proxies:
   client-fingerprint: chrome
   servername: pptest.userapi.com
   flow: xtls-rprx-vision
-- name: '0258 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0265 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 176.108.251.220
   port: 9443
@@ -26,7 +26,7 @@ proxies:
   client-fingerprint: chrome
   servername: www.io.ozone.ru
   flow: xtls-rprx-vision
-- name: '0334 | 🇷🇺 Russia | 🏳️ CIDR-HLL | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0346 | 🇷🇺 Russia | 🏳️ CIDR-HLL | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 178.248.232.105
   port: 55443
@@ -40,7 +40,21 @@ proxies:
   client-fingerprint: safari
   servername: rutube.ru
   flow: xtls-rprx-vision
-- name: '0652 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0361 | 🌐 Unknown | 🏳️ SNI-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: sub-edge-09x-1g.whitenw.net
+  port: 10490
+  uuid: 196aa94e-7aed-4487-990d-7763e45956b2
+  udp: true
+  tls: true
+  reality-opts:
+    public-key: MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI
+    short-id: '4326'
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  servername: taxi.yandex.ru
+  flow: xtls-rprx-vision
+- name: '0669 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 185.86.145.50
   port: 10488
@@ -55,7 +69,7 @@ proxies:
   client-fingerprint: chrome
   servername: ligastavok.ru
   flow: xtls-rprx-vision
-- name: '0869 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+- name: '0894 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 176.108.251.220
   port: 9443
@@ -65,7 +79,7 @@ proxies:
   client-fingerprint: chrome
   servername: www.io.ozone.ru
   flow: xtls-rprx-vision
-- name: '1042 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+- name: '1071 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
   type: vless
   server: 176.108.251.220
   port: 9443
@@ -161,11 +175,12 @@ proxy-groups:
   proxies:
   - ⚡️ Авто
   - '0007 | 🇷🇺 Russia | 🏳️ SNI-VK | VLESS | TG: @YoutubeUnBlockRu'
-  - '0258 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
-  - '0334 | 🇷🇺 Russia | 🏳️ CIDR-HLL | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
-  - '0652 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
-  - '0869 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
-  - '1042 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+  - '0265 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+  - '0346 | 🇷🇺 Russia | 🏳️ CIDR-HLL | 🏳️ SNI-Rutube | VLESS | TG: @YoutubeUnBlockRu'
+  - '0361 | 🌐 Unknown | 🏳️ SNI-Yandex | VLESS | TG: @YoutubeUnBlockRu'
+  - '0669 | 🇷🇺 Russia | 🏳️ CIDR-VK | 🏳️ SNI-OK | VLESS | TG: @YoutubeUnBlockRu'
+  - '0894 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
+  - '1071 | 🇷🇺 Russia | 🏳️ SNI-Ozon | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
