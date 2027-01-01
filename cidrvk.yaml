@@ -6,13 +6,22 @@ ipv6: true
 unified-delay: true
 tcp-concurrent: true
 proxies:
-- name: '0268 | 🇷🇺 Russia | 🏳️ CIDR-VK | SS | TG: @YoutubeUnBlockRu'
+- name: '0282 | 🇷🇺 Russia | 🏳️ CIDR-VK | SS | TG: @YoutubeUnBlockRu'
   type: ss
   server: 37.139.42.12
   port: 8443
   cipher: 2022-blake3-aes-256-gcm
   password: jsdxXoN9EqVUmpB3reQ/CyJLfoU3ksepSKgvTMVbswA=:OGdWcjJZUVM1QWZ5LVNMZmR2bVk1WXNoYmZfeVRteFQ=
   udp: true
+- name: '0295 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
+  type: vless
+  server: 185.86.145.21
+  port: 443
+  uuid: 402317bc-ea52-4e8a-b943-1d834efc491d
+  udp: true
+  tls: true
+  network: ws
+  servername: 185.86.145.21
 tun:
   enable: true
   stack: system
@@ -97,7 +106,8 @@ proxy-groups:
   hidden: true
   proxies:
   - ⚡️ Авто
-  - '0268 | 🇷🇺 Russia | 🏳️ CIDR-VK | SS | TG: @YoutubeUnBlockRu'
+  - '0282 | 🇷🇺 Russia | 🏳️ CIDR-VK | SS | TG: @YoutubeUnBlockRu'
+  - '0295 | 🇷🇺 Russia | 🏳️ CIDR-VK | VLESS | TG: @YoutubeUnBlockRu'
 - name: 📺 Youtube
   type: select
   hidden: true
